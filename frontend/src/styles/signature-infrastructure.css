@@ -1,0 +1,279 @@
+/* SUGIHARA Signature V2.8 */
+/* Shared Discovery and Inventory design */
+
+.signature-infrastructure {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.signature-infrastructure .device-kpi-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.signature-infrastructure .device-kpi {
+  min-height: 128px;
+}
+
+.signature-infrastructure div.device-kpi {
+  cursor: default;
+}
+
+.signature-infrastructure div.device-kpi:hover {
+  background: var(--panel);
+}
+
+.infra-green { color: var(--green); }
+.infra-red { color: var(--red); }
+.infra-yellow { color: var(--yellow); }
+.infra-neutral { color: var(--text); }
+
+.signature-infrastructure .infra-panel {
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.signature-infrastructure .panel-header,
+.signature-infrastructure .inv-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 20px;
+  margin: 0;
+}
+
+.signature-infrastructure .panel-header h2,
+.signature-infrastructure .inv-header h2 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.2px;
+}
+
+.signature-infrastructure .panel-header p,
+.signature-infrastructure .inv-header p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.signature-infrastructure .table-toolbar,
+.signature-infrastructure .inv-toolbar {
+  display: flex;
+  padding: 0 20px 14px;
+  margin: 0;
+  gap: 12px;
+}
+
+.signature-infrastructure .search-box,
+.signature-infrastructure .inv-search {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  background: var(--surface-input);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--muted);
+}
+
+.signature-infrastructure .inv-search input {
+  background: transparent;
+  color: var(--text);
+}
+
+.signature-infrastructure .inv-refresh,
+.signature-infrastructure .secondary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 8px 13px;
+  background: var(--surface-selected);
+  color: var(--blue);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.signature-infrastructure .inv-refresh:hover,
+.signature-infrastructure .secondary-button:hover {
+  background: var(--panel-hover);
+}
+
+.signature-infrastructure .device-filter-list {
+  padding: 0 20px 18px;
+}
+
+.signature-infrastructure .infra-table-scroll {
+  overflow: auto;
+  max-height: 65vh;
+}
+
+.signature-infrastructure .infra-table {
+  width: 100%;
+  min-width: 820px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.signature-infrastructure .infra-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 13px;
+  color: var(--muted);
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+.signature-infrastructure .infra-table td {
+  padding: 14px 13px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.signature-infrastructure .infra-table tr:hover td {
+  background: var(--panel-hover);
+}
+
+.signature-infrastructure .device-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.signature-infrastructure .device-name-cell strong {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.signature-infrastructure .device-name-cell small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.signature-infrastructure .device-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background: var(--surface-selected);
+  color: var(--blue);
+}
+
+.signature-infrastructure .infra-row-warning td {
+  background: color-mix(
+    in srgb, var(--yellow) 3%, var(--panel)
+  );
+}
+
+.signature-infrastructure .infra-row-offline td {
+  background: color-mix(
+    in srgb, var(--red) 3%, var(--panel)
+  );
+}
+
+.signature-infrastructure .infra-row-warning td:first-child {
+  box-shadow: inset 3px 0 var(--yellow);
+}
+
+.signature-infrastructure .infra-row-offline td:first-child {
+  box-shadow: inset 3px 0 var(--red);
+}
+
+.signature-infrastructure .service-status.green {
+  background: color-mix(
+    in srgb, var(--green) 10%, var(--panel)
+  );
+  color: var(--green);
+}
+
+.signature-infrastructure .service-status.neutral {
+  background: var(--surface-subtle);
+  color: var(--muted);
+}
+
+.signature-infrastructure .connection-label.green {
+  color: var(--green);
+}
+
+.signature-infrastructure .connection-label.red {
+  color: var(--red);
+}
+
+.signature-infrastructure .inv-pending {
+  color: var(--yellow);
+  background: color-mix(
+    in srgb, var(--yellow) 9%, var(--panel)
+  );
+}
+
+.signature-infrastructure .table-footer,
+.signature-infrastructure .infra-panel .inv-footer {
+  margin: 0;
+  padding: 15px 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.signature-infrastructure .infra-heading-count {
+  display: inline-block;
+  padding: 3px 8px;
+  margin-left: 10px;
+  border-radius: 5px;
+  background: var(--surface-subtle);
+  color: var(--muted);
+  font-size: 11px;
+  vertical-align: middle;
+}
+
+.signature-infrastructure .collection-footer {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.signature-infrastructure .infra-panel .error-banner {
+  margin: 0 20px 16px;
+}
+
+@container (max-width: 1100px) {
+  .signature-infrastructure .device-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 550px) {
+  .signature-infrastructure .device-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .signature-infrastructure .device-kpi {
+    min-height: 110px;
+    padding: 13px;
+  }
+
+  .signature-infrastructure .panel-header,
+  .signature-infrastructure .inv-header {
+    padding: 14px;
+  }
+
+  .signature-infrastructure .table-toolbar,
+  .signature-infrastructure .inv-toolbar,
+  .signature-infrastructure .device-filter-list {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}

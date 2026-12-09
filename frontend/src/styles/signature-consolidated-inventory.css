@@ -1,0 +1,223 @@
+/* SUGIHARA Signature V3.0 */
+/* Consolidated Device Inventory */
+
+.consolidated-inventory .consolidated-table {
+  min-width: 760px;
+  table-layout: fixed;
+}
+
+.consolidated-table th:first-child {
+  width: 34%;
+}
+
+.consolidated-table th:nth-child(2) {
+  width: 14%;
+}
+
+.consolidated-table th:nth-child(3) {
+  width: 20%;
+}
+
+.consolidated-table th:nth-child(4) {
+  width: 16%;
+}
+
+.consolidated-table th:nth-child(5) {
+  width: 16%;
+}
+
+.inventory-device-button {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+}
+
+.inventory-device-button .device-icon {
+  flex-shrink: 0;
+}
+
+.inventory-device-button > svg {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.inventory-device-identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.inventory-device-identity strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.inventory-device-identity small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.inventory-registration {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 550;
+}
+
+.inventory-registration.registered {
+  color: var(--green);
+  background: color-mix(
+    in srgb, var(--green) 9%, var(--panel)
+  );
+}
+
+.inventory-registration.pending {
+  color: var(--yellow);
+  background: color-mix(
+    in srgb, var(--yellow) 9%, var(--panel)
+  );
+}
+
+.inventory-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.inventory-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.inventory-status.infra-neutral {
+  color: var(--muted);
+}
+
+.consolidated-inventory .inventory-detail-row td {
+  background: var(--surface-subtle);
+  padding: 20px 24px;
+}
+
+.inventory-expanded-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.inventory-expanded-details small,
+.inventory-expanded-details strong {
+  display: block;
+}
+
+.inventory-expanded-details small {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+
+.inventory-expanded-details strong {
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.inventory-unmatched {
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.inventory-unmatched-toggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 14px;
+  padding: 20px;
+  background: transparent;
+  color: var(--text);
+  border: 0;
+  text-align: left;
+}
+
+.inventory-unmatched-toggle:hover {
+  background: var(--panel-hover);
+}
+
+.inventory-unmatched-toggle > svg:first-child {
+  color: var(--yellow);
+}
+
+.inventory-unmatched-toggle > div {
+  flex: 1;
+}
+
+.inventory-unmatched-toggle strong,
+.inventory-unmatched-toggle small,
+.inventory-unmatched-row strong,
+.inventory-unmatched-row small {
+  display: block;
+}
+
+.inventory-unmatched-toggle strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.inventory-unmatched-toggle small,
+.inventory-unmatched-row small {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.inventory-unmatched-content {
+  padding: 0 20px 18px;
+}
+
+.inventory-unmatched-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+
+.inventory-unmatched-row strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.inventory-review-note {
+  color: var(--muted);
+  font-size: 11px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.inventory-device-button:focus-visible,
+.inventory-unmatched-toggle:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+
+@container (max-width: 800px) {
+  .inventory-expanded-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

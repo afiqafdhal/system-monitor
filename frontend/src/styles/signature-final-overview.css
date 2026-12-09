@@ -1,0 +1,248 @@
+/* SUGIHARA Signature V2.2 */
+/* Final executive overview refinements */
+
+.executive-status-strip {
+  padding: 16px 20px;
+  min-height: 72px;
+}
+
+.executive-status-message {
+  gap: 13px;
+}
+
+.executive-status-message > svg {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+}
+
+.executive-status-content {
+  min-width: 0;
+}
+
+.executive-status-content strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.executive-status-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.executive-status-separator {
+  color: var(--border);
+}
+
+/* KPI typography */
+
+.executive-kpi {
+  display: flex;
+  flex-direction: column;
+  min-height: 138px;
+}
+
+.executive-number {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.executive-kpi small {
+  margin-top: auto;
+}
+
+.executive-kpi-top {
+  width: 100%;
+  line-height: 1.4;
+}
+
+/* Chart panels */
+
+.executive-insight-grid {
+  align-items: stretch;
+}
+
+.executive-insight-grid .executive-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.executive-insight-grid .executive-availability {
+  flex: 1;
+}
+
+.executive-ring-value {
+  font-size: 26px;
+}
+
+.executive-ring-label {
+  font-size: 10px;
+}
+
+.executive-panel-footer {
+  margin-top: 20px;
+}
+
+/* Lower overview panels */
+
+.executive-bottom-grid {
+  grid-template-columns:
+    minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+/* Active incidents */
+
+.incident-table-heading,
+.incident-table-row {
+  display: grid;
+  grid-template-columns:
+    18px minmax(85px, .95fr)
+    minmax(0, 1.4fr) 68px 14px;
+  align-items: center;
+  gap: 10px;
+}
+
+.incident-table-heading {
+  padding: 9px 6px;
+  background: var(--surface-subtle);
+  border-radius: 5px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .35px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.incident-table-heading span:first-child {
+  grid-column: 2;
+}
+
+.incident-table-row {
+  padding: 15px 6px;
+  min-height: 66px;
+}
+
+.incident-device {
+  min-width: 0;
+}
+
+.incident-device strong {
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.incident-message {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.incident-severity {
+  justify-content: center;
+  width: fit-content;
+}
+
+/* Recent activity */
+
+.executive-bottom-grid
+.executive-panel:last-child
+.executive-list-row {
+  min-height: 68px;
+}
+
+.executive-bottom-grid
+.executive-list-content time {
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+}
+
+.executive-link {
+  font-weight: 500;
+}
+
+/* Header refinement */
+
+.dashboard-header {
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.header-title h1 {
+  letter-spacing: -.7px;
+}
+
+.header-actions .icon-button {
+  width: 36px;
+  height: 36px;
+}
+
+.connection-status {
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.last-updated strong {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Responsive layout */
+
+@container (max-width: 1050px) {
+  .executive-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container (max-width: 600px) {
+  .incident-table-heading {
+    display: none;
+  }
+
+  .incident-table-row {
+    grid-template-columns:
+      18px minmax(0, 1fr) 68px 14px;
+    gap: 7px;
+  }
+
+  .incident-device {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .incident-message {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
+
+  .incident-severity {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .incident-table-row > svg:last-child {
+    grid-column: 4;
+    grid-row: 1;
+  }
+
+  .executive-status-details {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .executive-status-separator {
+    display: none;
+  }
+
+  .executive-kpi {
+    min-height: 110px;
+  }
+}

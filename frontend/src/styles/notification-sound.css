@@ -1,0 +1,125 @@
+.sound-control {
+  position: relative;
+}
+
+.sound-active {
+  color: var(--green) !important;
+}
+
+.sound-settings-panel {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  width: min(360px, calc(100vw - 30px));
+  padding: 20px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 12px 35px #0006;
+  z-index: 1000;
+}
+
+.sound-settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.sound-settings-header h3 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.sound-settings-header p,
+.sound-state,
+.sound-help {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sound-enable-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: #23466d;
+  border: 1px solid #365b83;
+  border-radius: 8px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.sound-enable-button:hover {
+  background: #2c5683;
+}
+
+.sound-state {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.sound-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sound-option-label {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 5px;
+}
+
+.sound-option-label strong {
+  font-size: 13px;
+}
+
+.sound-option-label small {
+  color: var(--muted);
+  font-size: 11px;
+  grid-row: 2;
+}
+
+.sound-option-label input {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  accent-color: var(--blue);
+}
+
+.sound-test-button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: var(--panel-hover);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+}
+
+.sound-volume {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 0 8px;
+  font-size: 13px;
+}
+
+.sound-volume-slider {
+  width: 100%;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+
+.sound-help {
+  display: block;
+  line-height: 1.5;
+  margin-top: 15px;
+}

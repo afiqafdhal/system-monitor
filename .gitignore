@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Compiled frontend builds
+dist/
+dist-*/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+**/.ssh/
+**/credentials.json
+**/secrets.json
+
+# Internal production configurations
+/config/
+
+# Database backups and collected data
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.csv
+
+# Development and backup directories
+/backups/
+/audits/
+/development/
+
+# Backup and temporary files
+*.bak
+*.bak.*
+*.backup
+*.pre-final
+*.tmp
+*.log
+
+# Internal service catalogue — review before including
+/frontend/src/data/serviceCatalogue.json
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Accidental terminal files
+/backend/do systemctl daemon-reload
+/backend/o systemd-analyze verify*
+/backend/stemctl cat system-monitor.service
+/frontend/src/components/Sidebar.jsxcode
+
+# Internal network scripts pending review
+/scripts/onboard_device.sh
+/scripts/install_monitoring.sh
+
+# Test device configuration pending review
+/backend/tests/config/

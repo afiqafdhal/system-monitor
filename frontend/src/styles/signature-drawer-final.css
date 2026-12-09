@@ -1,0 +1,40 @@
+/* Final device drawer refinements */
+
+.premium-device-drawer .drawer-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.premium-device-drawer .drawer-section-heading h3 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.drawer-service-summary,
+.drawer-issue-summary {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.premium-device-drawer .drawer-issue {
+  line-height: 1.5;
+}
+
+.premium-device-drawer .detail-grid {
+  margin-top: 22px;
+}
+
+.premium-device-drawer .service-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,144 @@
+/* SUGIHARA Signature V2.5 */
+
+.device-kpi-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.device-kpi {
+  display: flex;
+  flex-direction: column;
+  min-height: 128px;
+  padding: 17px;
+  transition: background-color 150ms ease;
+}
+
+.device-kpi-top {
+  width: 100%;
+}
+
+.device-kpi.selected {
+  border-color: color-mix(
+    in srgb, var(--blue) 35%, var(--border)
+  );
+  background: var(--surface-selected);
+}
+
+.device-kpi-description {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: auto;
+  padding-top: 7px;
+}
+
+.device-kpi-value {
+  font-size: 34px;
+}
+
+.device-filter.active {
+  border-color: color-mix(
+    in srgb, var(--blue) 35%, var(--border)
+  );
+}
+
+.premium-device-table td {
+  padding: 15px 12px;
+}
+
+.premium-device-row {
+  cursor: pointer;
+}
+
+.premium-device-row.row-critical td {
+  background: color-mix(
+    in srgb, var(--red) 3%, var(--panel)
+  );
+}
+
+.premium-device-row.row-warning td {
+  background: color-mix(
+    in srgb, var(--yellow) 3%, var(--panel)
+  );
+}
+
+.premium-device-row td:first-child {
+  box-shadow: inset 3px 0 transparent;
+}
+
+.premium-device-row.row-critical td:first-child {
+  box-shadow: inset 3px 0 var(--red);
+}
+
+.premium-device-row.row-warning td:first-child {
+  box-shadow: inset 3px 0 var(--yellow);
+}
+
+.premium-device-table tbody tr:hover td {
+  background: var(--panel-hover);
+}
+
+.premium-metric {
+  min-width: 72px;
+  max-width: 110px;
+  gap: 7px;
+}
+
+.premium-metric-track {
+  height: 5px;
+}
+
+.premium-metric-value {
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.premium-metric-fill.green {
+  opacity: .8;
+}
+
+.premium-device-table .device-name-cell strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.premium-failure-count {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.premium-device-row.row-critical
+.premium-failure-count {
+  color: var(--red);
+}
+
+.premium-device-table td:last-child .icon-button {
+  background: transparent;
+}
+
+@container (max-width: 1100px) {
+  .device-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 550px) {
+  .device-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .device-kpi {
+    padding: 13px;
+    min-height: 110px;
+  }
+
+  .device-kpi-value {
+    font-size: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .device-kpi {
+    transition: none;
+  }
+}

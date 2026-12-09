@@ -1,0 +1,65 @@
+/* SUGIHARA SYSTEM MONITOR V2 */
+/* Signature Midnight Design System */
+
+:root {
+  color-scheme: dark;
+
+  --background: #0b1018;
+  --sidebar: #111923;
+  --panel: #151f2d;
+  --panel-hover: #1b2838;
+  --border: #273444;
+
+  --text: #e8edf4;
+  --muted: #94a3b8;
+
+  --blue: #60a5fa;
+  --green: #4ade80;
+  --yellow: #fbbf24;
+  --red: #f87171;
+
+  --brand: #991b1b;
+
+  --surface-input: #101720;
+  --surface-selected: #23354a;
+  --surface-subtle: #192433;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --font-family: "Inter Variable", "Inter", "Segoe UI",
+    Arial, sans-serif;
+}
+
+/* Corporate Light */
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --background: #f4f6f9;
+  --sidebar: #ffffff;
+  --panel: #ffffff;
+  --panel-hover: #f1f5f9;
+  --border: #dce3eb;
+
+  --text: #182230;
+  --muted: #526174;
+
+  --blue: #2563eb;
+  --green: #15803d;
+  --yellow: #a16207;
+  --red: #dc2626;
+
+  --surface-input: #f8fafc;
+  --surface-selected: #e8f0fc;
+  --surface-subtle: #f1f5f9;
+}

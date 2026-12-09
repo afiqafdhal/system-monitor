@@ -1,0 +1,135 @@
+/* SUGIHARA Corporate Light */
+
+/* Shared appearance controls */
+
+.appearance-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.appearance-error {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 220px;
+  padding: 10px;
+  background: var(--panel);
+  color: var(--red);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  z-index: 1000;
+}
+
+/* Light theme surfaces */
+
+:root[data-theme="light"] {
+  background: var(--background);
+  color: var(--text);
+}
+
+[data-theme="light"] body,
+[data-theme="light"] .main-content {
+  background: var(--background);
+  color: var(--text);
+}
+
+[data-theme="light"] .sidebar {
+  background: var(--sidebar);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .dashboard-panel,
+[data-theme="light"] .summary-card,
+[data-theme="light"] .device-modal,
+[data-theme="light"] .executive-panel,
+[data-theme="light"] .executive-kpi,
+[data-theme="light"] .sound-settings-panel {
+  background: var(--panel);
+  border-color: var(--border);
+  color: var(--text);
+  box-shadow: none;
+}
+
+[data-theme="light"] .signature-sidebar .nav-item {
+  color: var(--muted);
+}
+
+[data-theme="light"] .signature-sidebar .nav-item.active {
+  background: var(--surface-selected);
+  color: var(--blue);
+}
+
+[data-theme="light"] .device-table th {
+  background: var(--surface-subtle);
+  color: var(--muted);
+}
+
+[data-theme="light"] .device-table td {
+  color: var(--text);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .device-table tr:hover td {
+  background: var(--panel-hover);
+}
+
+[data-theme="light"] .search-box,
+[data-theme="light"] input,
+[data-theme="light"] select {
+  background: var(--surface-input);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+[data-theme="light"] input::placeholder {
+  color: var(--muted);
+}
+
+[data-theme="light"] .notification-row {
+  background: var(--panel);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .notification-row.unread {
+  background: var(--surface-selected);
+}
+
+[data-theme="light"] .secondary-button,
+[data-theme="light"] .sound-enable-button {
+  background: var(--surface-selected);
+  color: var(--blue);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .icon-button {
+  background: var(--panel);
+  color: var(--muted);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .icon-button:hover {
+  background: var(--panel-hover);
+  color: var(--text);
+}
+
+[data-theme="light"] .sound-test-button {
+  background: var(--surface-subtle);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .signature-logo {
+  border: 1px solid var(--border);
+}
+
+/* Tabular monitoring figures */
+
+.executive-number,
+.summary-value,
+.executive-ring-value,
+.device-table,
+.last-updated strong {
+  font-variant-numeric: tabular-nums;
+}

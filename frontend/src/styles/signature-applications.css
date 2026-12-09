@@ -1,0 +1,202 @@
+/* SUGIHARA Signature V3.3 */
+/* Application Monitoring */
+
+.am-green { color: var(--green); }
+.am-red { color: var(--red); }
+.am-yellow { color: var(--yellow); }
+.am-blue { color: var(--blue); }
+.am-neutral { color: var(--muted); }
+
+.signature-applications .device-kpi-value.am-neutral {
+  color: var(--text);
+}
+
+.signature-applications .am-table {
+  min-width: 680px;
+}
+
+.am-table th:first-child {
+  width: 42%;
+}
+
+.am-table th:nth-child(2) {
+  width: 15%;
+}
+
+.am-table th:nth-child(3) {
+  width: 20%;
+}
+
+.am-table th:nth-child(4) {
+  width: 18%;
+}
+
+.am-table th:last-child {
+  width: 5%;
+}
+
+.am-source-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+}
+
+.am-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.am-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.am-application-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  color: var(--text);
+  border: 0;
+  text-align: left;
+}
+
+.am-application-button .device-icon {
+  flex-shrink: 0;
+}
+
+.am-application-button strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.am-clickable-row {
+  cursor: pointer;
+}
+
+.signature-applications .am-monitor-type {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.am-response {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+.am-details-button {
+  padding: 7px;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+}
+
+.am-details-button:hover {
+  color: var(--blue);
+  background: var(--surface-selected);
+}
+
+.am-application-button:focus-visible,
+.am-details-button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.am-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--yellow);
+  background: var(--panel);
+  border-radius: 7px;
+}
+
+.am-warning > svg {
+  color: var(--yellow);
+  flex-shrink: 0;
+}
+
+.am-warning strong {
+  font-size: 13px;
+  color: var(--yellow);
+}
+
+.am-warning p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.am-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.premium-device-dialog.application-details-dialog {
+  width: min(650px, 100vw);
+}
+
+.application-details-dialog .ad-value {
+  font-size: 23px;
+  overflow-wrap: anywhere;
+}
+
+.application-details-dialog .ad-value.sd-green {
+  color: var(--green);
+}
+
+.application-details-dialog .ad-value.sd-red {
+  color: var(--red);
+}
+
+.application-details-dialog .ad-value.sd-yellow {
+  color: var(--yellow);
+}
+
+.application-details-dialog .sd-blue {
+  color: var(--blue);
+}
+
+.application-details-dialog .ad-value.sd-blue {
+  color: var(--blue);
+}
+
+.application-details-dialog .ad-value.sd-neutral {
+  color: var(--muted);
+}
+
+.ad-information-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.ad-information-row span {
+  color: var(--muted);
+}
+
+.ad-information-row strong {
+  color: var(--text);
+  font-weight: 500;
+  text-align: right;
+  overflow-wrap: anywhere;
+}

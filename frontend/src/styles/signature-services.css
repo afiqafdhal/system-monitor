@@ -1,0 +1,174 @@
+/* SUGIHARA Signature V3.1 */
+
+.signature-services .sm-kpi-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.signature-services .sm-table {
+  min-width: 620px;
+}
+
+.sm-table th:first-child {
+  width: 38%;
+}
+
+.sm-table th:nth-child(2) {
+  width: 28%;
+}
+
+.sm-table th:nth-child(3) {
+  width: 28%;
+}
+
+.sm-table th:last-child {
+  width: 6%;
+}
+
+.sm-device-count {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.sm-device-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  padding: 0;
+}
+
+.sm-device-button .device-icon {
+  flex-shrink: 0;
+}
+
+.sm-device-button strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sm-device-button small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.sm-service-count {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sm-service-count strong {
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.sm-progress {
+  width: 120px;
+  max-width: 100%;
+  height: 5px;
+  background: var(--surface-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sm-progress > div {
+  height: 100%;
+  background: var(--green);
+  border-radius: inherit;
+}
+
+.sm-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.sm-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.sm-status.infra-neutral {
+  color: var(--muted);
+}
+
+.sm-expand-button {
+  padding: 7px;
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+  color: var(--muted);
+}
+
+.sm-expand-button:hover {
+  background: var(--surface-selected);
+  color: var(--blue);
+}
+
+.signature-services .sm-details-row td {
+  padding: 22px 28px;
+  background: var(--surface-subtle);
+}
+
+.sm-details h4 {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.sm-detail-service {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sm-detail-service strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+
+.sm-detail-service small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.sm-other-services {
+  margin-top: 24px;
+}
+
+.sm-other-services > p {
+  font-size: 12px;
+}
+
+.sm-device-button:focus-visible,
+.sm-expand-button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+@container (max-width: 1000px) {
+  .signature-services .sm-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

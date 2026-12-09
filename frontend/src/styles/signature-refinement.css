@@ -1,0 +1,271 @@
+/* Signature Midnight V2.1 */
+/* Typography, proportion and visual hierarchy */
+
+:root {
+  font-family: var(--font-family);
+  font-optical-sizing: auto;
+  font-synthesis: none;
+}
+
+body {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Corporate branding */
+
+.signature-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 7px;
+}
+
+.signature-logo img {
+  width: 170px;
+  height: 85px;
+}
+
+.signature-brand-text strong {
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: .6px;
+}
+
+.signature-brand-text small {
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.signature-group-label {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.signature-sidebar .nav-item {
+  font-size: 13px;
+  min-height: 43px;
+}
+
+.header-title h1 {
+  font-size: 27px;
+  font-weight: 650;
+  letter-spacing: -.85px;
+}
+
+/* Executive overview */
+
+.executive-overview {
+  gap: 20px;
+}
+
+.executive-status-strip {
+  padding: 16px 18px;
+}
+
+.executive-status-message strong {
+  font-size: 14px;
+  font-weight: 550;
+}
+
+.executive-kpi-grid {
+  gap: 14px;
+}
+
+.executive-kpi {
+  padding: 19px 18px;
+  min-height: 136px;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.executive-kpi-top {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.executive-kpi-top svg {
+  opacity: .8;
+}
+
+.executive-number {
+  font-size: 36px;
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  margin: 14px 0 10px;
+}
+
+.executive-kpi small {
+  font-size: 11px;
+  display: block;
+}
+
+.executive-panel {
+  padding: 22px;
+}
+
+.executive-panel-header h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.executive-panel-header p {
+  font-size: 12px;
+}
+
+.executive-panel-header {
+  margin-bottom: 24px;
+}
+
+/* Balanced ring charts */
+
+.executive-availability {
+  grid-template-columns:
+    minmax(130px, 190px) minmax(110px, 190px);
+  justify-content: center;
+  gap: 32px;
+  min-height: 195px;
+}
+
+.executive-ring {
+  max-width: 190px;
+}
+
+.executive-ring-value {
+  font-size: 25px;
+  font-weight: 650;
+  letter-spacing: -.7px;
+  font-variant-numeric: tabular-nums;
+}
+
+.executive-ring-label {
+  font-size: 10px;
+}
+
+.executive-app-legend {
+  gap: 16px;
+}
+
+.executive-legend-row {
+  font-size: 13px;
+}
+
+.executive-legend-row strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.executive-panel-footer {
+  font-size: 13px;
+}
+
+/* Incident rows */
+
+.executive-list-row {
+  padding: 15px 8px;
+  gap: 12px;
+}
+
+.executive-list-content strong {
+  font-size: 14px;
+  font-weight: 550;
+}
+
+.executive-list-content small {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.executive-list-content time {
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.incident-severity {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 550;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.incident-severity.is-critical {
+  color: var(--red);
+  background: color-mix(
+    in srgb, var(--red) 10%, transparent
+  );
+}
+
+.incident-severity.is-warning {
+  color: var(--yellow);
+  background: color-mix(
+    in srgb, var(--yellow) 10%, transparent
+  );
+}
+
+.executive-bottom-grid {
+  align-items: start;
+}
+
+/* Responsive proportions */
+
+@container (max-width: 1100px) {
+  .executive-kpi {
+    min-height: 120px;
+  }
+
+  .executive-number {
+    font-size: 32px;
+  }
+}
+
+@container (max-width: 900px) {
+  .executive-availability {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 18px;
+  }
+
+  .executive-app-legend {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+@container (max-width: 700px) {
+  .executive-availability {
+    grid-template-columns:
+      minmax(110px, 160px) 1fr;
+  }
+
+  .executive-panel {
+    padding: 17px;
+  }
+}
+
+@container (max-width: 480px) {
+  .executive-availability {
+    grid-template-columns: 1fr;
+  }
+
+  .executive-number {
+    font-size: 28px;
+  }
+
+  .executive-kpi {
+    padding: 14px;
+  }
+
+  .incident-severity {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .executive-kpi {
+    transition: none;
+  }
+}

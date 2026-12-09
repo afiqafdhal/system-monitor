@@ -1,0 +1,143 @@
+/* SUGIHARA Device Monitoring — Final Polish */
+
+.device-tool-button.active {
+  background: var(--surface-selected);
+  color: var(--blue);
+  border-color: color-mix(
+    in srgb, var(--blue) 35%, var(--border)
+  );
+}
+
+.device-tool-button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* Device drawer */
+
+.premium-device-dialog {
+  width: min(650px, 100vw);
+}
+
+.premium-device-drawer .modal-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 15px 0;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+
+.premium-device-drawer .drawer-metric-red {
+  border-color: color-mix(
+    in srgb, var(--red) 45%, var(--border)
+  );
+}
+
+.premium-device-drawer .drawer-metric-yellow {
+  border-color: color-mix(
+    in srgb, var(--yellow) 45%, var(--border)
+  );
+}
+
+.premium-device-drawer .drawer-metric-red strong {
+  color: var(--red);
+}
+
+.premium-device-drawer .drawer-metric-yellow strong {
+  color: var(--yellow);
+}
+
+.drawer-metric-track {
+  height: 6px;
+  margin-top: 13px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.drawer-metric-fill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.drawer-metric-fill.normal {
+  background: var(--green);
+}
+
+.drawer-metric-fill.yellow {
+  background: var(--yellow);
+}
+
+.drawer-metric-fill.red {
+  background: var(--red);
+}
+
+.drawer-metric-state {
+  display: block;
+  margin-top: 9px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.drawer-metric-state.red {
+  color: var(--red);
+}
+
+.drawer-metric-state.yellow {
+  color: var(--yellow);
+}
+
+/* Theme-aware service labels */
+
+.premium-device-drawer .service-status.green {
+  background: color-mix(
+    in srgb, var(--green) 10%, var(--panel)
+  );
+  color: var(--green);
+}
+
+.premium-device-drawer .service-status.neutral {
+  background: var(--surface-subtle);
+  color: var(--muted);
+}
+
+/* Theme-aware detected issues */
+
+.premium-device-drawer .drawer-issue {
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 6px;
+  background: var(--surface-subtle);
+  color: var(--text);
+  border: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.premium-device-drawer .drawer-issue.critical {
+  background: color-mix(
+    in srgb, var(--red) 7%, var(--panel)
+  );
+  border-color: color-mix(
+    in srgb, var(--red) 25%, var(--border)
+  );
+}
+
+.premium-device-drawer .drawer-issue.warning {
+  background: color-mix(
+    in srgb, var(--yellow) 7%, var(--panel)
+  );
+  border-color: color-mix(
+    in srgb, var(--yellow) 25%, var(--border)
+  );
+}
+
+.drawer-issue.critical .muted {
+  color: var(--red);
+  text-transform: capitalize;
+}
+
+.drawer-issue.warning .muted {
+  color: var(--yellow);
+  text-transform: capitalize;
+}

@@ -1,0 +1,357 @@
+/* SUGIHARA Signature V2.4 */
+/* Premium Device Monitoring */
+
+.premium-devices {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.premium-devices .green { color: var(--green); }
+.premium-devices .yellow { color: var(--yellow); }
+.premium-devices .red { color: var(--red); }
+.premium-devices .neutral { color: var(--text); }
+
+.device-kpi-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.device-kpi {
+  text-align: left;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.device-kpi:hover {
+  background: var(--panel-hover);
+}
+
+.device-kpi.selected {
+  border-color: var(--blue);
+}
+
+.device-kpi-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.device-kpi-top svg {
+  flex-shrink: 0;
+}
+
+.device-kpi-value {
+  display: block;
+  margin-top: 13px;
+  font-size: 33px;
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+}
+
+.premium-device-panel {
+  overflow: hidden;
+}
+
+.premium-device-panel .panel-header {
+  padding: 20px;
+}
+
+.premium-device-panel .panel-header h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.premium-device-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px 16px;
+}
+
+.premium-device-toolbar .search-box {
+  flex: 1;
+  min-width: min(100%, 200px);
+}
+
+.device-tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 10px 13px;
+  background: var(--surface-input);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.device-tool-button:hover {
+  background: var(--panel-hover);
+}
+
+.device-filter-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0 20px 18px;
+}
+
+.device-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.device-filter span {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  background: var(--surface-subtle);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.device-filter:hover {
+  background: var(--panel-hover);
+}
+
+.device-filter.active {
+  background: var(--surface-selected);
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+.premium-table-scroll {
+  overflow: auto;
+  max-height: 68vh;
+}
+
+.premium-device-table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.premium-device-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--surface-subtle);
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  padding: 12px;
+}
+
+.device-sort-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  text-transform: inherit;
+}
+
+.device-sort-button:hover {
+  color: var(--blue);
+}
+
+.device-sort-button svg {
+  color: var(--muted);
+}
+
+.premium-device-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.premium-device-table tbody tr:hover td {
+  background: var(--panel-hover);
+}
+
+.premium-device-table .device-name-cell {
+  gap: 10px;
+  min-width: 145px;
+}
+
+.premium-device-table .device-name-cell strong {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.premium-device-table .device-name-cell small {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.premium-device-table .device-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background: var(--surface-selected);
+  color: var(--blue);
+}
+
+.premium-connection {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.premium-connection i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+.premium-health {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 550;
+  padding: 5px 7px;
+  border-radius: 5px;
+  white-space: nowrap;
+  background: color-mix(
+    in srgb, currentColor 8%, transparent
+  );
+}
+
+.premium-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 62px;
+  max-width: 95px;
+}
+
+.premium-metric-value {
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.premium-metric-track {
+  width: 100%;
+  height: 5px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.premium-metric-fill {
+  height: 100%;
+  background: currentColor;
+  border-radius: 3px;
+}
+
+.premium-temperature {
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.premium-failure-count {
+  color: var(--red);
+  font-weight: 600;
+}
+
+.premium-table-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.device-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.device-pagination select {
+  min-height: 32px;
+  padding: 4px 10px;
+  background: var(--surface-input);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.device-pagination .icon-button {
+  width: 32px;
+  height: 32px;
+}
+
+.premium-device-note {
+  font-size: 11px;
+  color: var(--muted);
+  padding: 0 2px;
+}
+
+@container (max-width: 950px) {
+  .device-kpi-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 550px) {
+  .device-kpi-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .device-kpi {
+    padding: 13px;
+  }
+
+  .device-kpi-value {
+    font-size: 27px;
+  }
+
+  .device-filter-list,
+  .premium-device-toolbar,
+  .premium-device-panel .panel-header,
+  .premium-table-footer {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}

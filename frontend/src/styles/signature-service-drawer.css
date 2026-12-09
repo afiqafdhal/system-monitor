@@ -1,0 +1,197 @@
+/* SUGIHARA Signature V3.2 */
+/* Service Details Drawer */
+
+.premium-device-dialog.service-details-dialog {
+  width: min(650px, 100vw);
+}
+
+.service-details-drawer .modal-header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--panel);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sd-condition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 550;
+  margin: 16px 0;
+}
+
+.sd-condition-dot {
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+.sd-green {
+  color: var(--green);
+}
+
+.sd-yellow {
+  color: var(--yellow);
+}
+
+.sd-red {
+  color: var(--red);
+}
+
+.sd-neutral {
+  color: var(--muted);
+}
+
+.service-details-drawer .sd-active-value {
+  color: var(--green);
+}
+
+.sd-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  margin: 18px 0;
+  border: 1px solid color-mix(
+    in srgb, var(--yellow) 24%, var(--border)
+  );
+  border-radius: 7px;
+  background: color-mix(
+    in srgb, var(--yellow) 5%, var(--panel)
+  );
+}
+
+.sd-notice > svg {
+  color: var(--yellow);
+  flex-shrink: 0;
+}
+
+.sd-notice strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--yellow);
+}
+
+.sd-notice p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.sd-verification-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  padding: 12px 0;
+  line-height: 1.5;
+}
+
+.sd-verification-note svg {
+  flex-shrink: 0;
+}
+
+.sd-service-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sd-service-row > svg {
+  flex-shrink: 0;
+}
+
+.sd-service-identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.sd-service-identity strong {
+  display: block;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+
+.sd-service-identity small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 5px;
+}
+
+.sd-status {
+  flex-shrink: 0;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 550;
+  background: var(--surface-subtle);
+}
+
+.sd-status.sd-green {
+  background: color-mix(
+    in srgb, var(--green) 10%, var(--panel)
+  );
+}
+
+.sd-status.sd-yellow {
+  background: color-mix(
+    in srgb, var(--yellow) 10%, var(--panel)
+  );
+}
+
+.sd-status.sd-red {
+  background: color-mix(
+    in srgb, var(--red) 10%, var(--panel)
+  );
+}
+
+.sd-other-note {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.signature-services .sm-unavailable-row td {
+  background: color-mix(
+    in srgb, var(--yellow) 3%, var(--panel)
+  );
+}
+
+.signature-services .sm-unavailable-row td:first-child {
+  box-shadow: inset 3px 0 var(--yellow);
+}
+
+.signature-services .sm-clickable-row {
+  cursor: pointer;
+}
+
+.signature-services .sm-progress-attention > div {
+  background: var(--yellow);
+}
+
+@media (max-width: 480px) {
+  .sd-service-row {
+    gap: 8px;
+  }
+
+  .sd-service-identity strong {
+    font-size: 12px;
+  }
+
+  .sd-status {
+    padding: 4px 6px;
+  }
+}

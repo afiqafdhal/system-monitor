@@ -1,0 +1,85 @@
+/* SUGIHARA Signature V2.9 */
+/* Unified Infrastructure Inventory */
+
+.unified-inventory {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.inventory-navigation {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+}
+
+.inventory-nav-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 12px 4px 15px;
+
+  background: transparent;
+  color: var(--muted);
+
+  border: 0;
+  border-bottom: 2px solid transparent;
+
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+
+  transition:
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.inventory-nav-tab:hover {
+  color: var(--text);
+}
+
+.inventory-nav-tab.active {
+  color: var(--blue);
+  border-bottom-color: var(--blue);
+  font-weight: 600;
+}
+
+.inventory-nav-tab:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -3px;
+  border-radius: 4px;
+}
+
+.inventory-nav-tab svg {
+  flex-shrink: 0;
+}
+
+.unified-inventory-content {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .inventory-navigation {
+    gap: 20px;
+  }
+
+  .inventory-nav-tab {
+    font-size: 12px;
+    gap: 7px;
+  }
+
+  .unified-inventory {
+    gap: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inventory-nav-tab {
+    transition: none;
+  }
+}

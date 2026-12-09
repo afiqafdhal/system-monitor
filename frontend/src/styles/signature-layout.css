@@ -1,0 +1,542 @@
+/* SUGIHARA — Signature Midnight V2 */
+
+:root {
+  font-family: var(--font-family);
+  background: var(--background);
+  color: var(--text);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-size: 14px;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+/* Sidebar */
+
+.signature-sidebar {
+  width: 236px;
+  padding: 22px 12px 14px;
+  background: var(--sidebar);
+  border-right: 1px solid var(--border);
+  transition: width 180ms ease;
+  overflow: hidden;
+}
+
+.signature-sidebar.is-collapsed {
+  width: 72px;
+}
+
+.signature-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 22px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+
+.signature-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.signature-logo img {
+  display: block;
+  position: absolute;
+  width: 150px;
+  max-width: none;
+  height: 75px;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+}
+
+.signature-brand-text {
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.signature-brand-text strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+}
+
+.signature-brand-text small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.signature-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex: 1;
+}
+
+.signature-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.signature-group-label {
+  color: var(--muted);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+  font-weight: 600;
+  padding: 0 10px 8px;
+}
+
+.signature-sidebar .nav-item {
+  position: relative;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 10px;
+  min-height: 42px;
+  gap: 11px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.signature-sidebar .nav-item svg {
+  flex-shrink: 0;
+}
+
+.signature-sidebar .nav-item:hover {
+  background: var(--panel-hover);
+  color: var(--text);
+}
+
+.signature-sidebar .nav-item.active {
+  background: var(--surface-selected);
+  color: var(--blue);
+  border-color: var(--border);
+}
+
+.signature-sidebar .nav-item.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  bottom: 9px;
+  width: 2px;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.signature-nav-label {
+  white-space: nowrap;
+}
+
+.signature-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.signature-server-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px;
+  color: var(--muted);
+}
+
+.signature-server-info svg {
+  flex-shrink: 0;
+}
+
+.signature-server-label {
+  white-space: nowrap;
+}
+
+.signature-server-label strong {
+  display: block;
+  font-size: 12px;
+  color: var(--text);
+}
+
+.signature-server-label small {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.signature-collapse {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 12px 10px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 12px;
+}
+
+.signature-collapse:hover {
+  background: var(--panel-hover);
+  color: var(--text);
+}
+
+.is-collapsed .signature-brand-text,
+.is-collapsed .signature-group-label,
+.is-collapsed .signature-nav-label,
+.is-collapsed .signature-server-label,
+.is-collapsed .signature-collapse span {
+  display: none;
+}
+
+.is-collapsed .signature-brand {
+  padding-left: 0;
+  padding-right: 0;
+  justify-content: center;
+}
+
+.is-collapsed .nav-item,
+.is-collapsed .signature-server-info,
+.is-collapsed .signature-collapse {
+  justify-content: center;
+}
+
+.is-collapsed .notification-count {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 9px;
+  padding: 2px 4px;
+}
+
+/* Main content and header */
+
+.main-content {
+  padding: 24px;
+}
+
+.dashboard-header {
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-title h1 {
+  font-size: 25px;
+  font-weight: 650;
+  letter-spacing: -0.6px;
+}
+
+.header-title p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.header-actions {
+  gap: 10px;
+}
+
+.icon-button {
+  border-radius: 7px;
+  background: var(--panel);
+  border-color: var(--border);
+  color: var(--muted);
+}
+
+.icon-button:hover {
+  background: var(--panel-hover);
+  color: var(--text);
+}
+
+/* Overview */
+
+.overview-banner {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.overview-banner h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.overview-banner p {
+  color: var(--muted);
+}
+
+.overview-banner svg {
+  color: var(--muted);
+}
+
+/* Compact metric cards */
+
+.summary-grid {
+  grid-template-columns:
+    repeat(auto-fit, minmax(165px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: none;
+}
+
+.summary-card-header {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.summary-value {
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -0.8px;
+  margin: 10px 0 5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary-description {
+  font-size: 11px;
+}
+
+.summary-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+}
+
+.summary-icon.blue {
+  background: color-mix(
+    in srgb, var(--blue) 10%, transparent
+  );
+}
+
+.summary-icon.green {
+  background: color-mix(
+    in srgb, var(--green) 10%, transparent
+  );
+}
+
+.summary-icon.yellow {
+  background: color-mix(
+    in srgb, var(--yellow) 10%, transparent
+  );
+}
+
+.summary-icon.red {
+  background: color-mix(
+    in srgb, var(--red) 10%, transparent
+  );
+}
+
+/* Shared panels and tables */
+
+.dashboard-panel,
+.applications-panel,
+.application-summary-card {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.panel-header {
+  padding: 18px 20px;
+}
+
+.panel-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.table-toolbar {
+  padding: 0 20px 16px;
+}
+
+.search-box,
+select {
+  background: var(--surface-input);
+  border-color: var(--border);
+  color: var(--text);
+  border-radius: 6px;
+}
+
+.device-table {
+  font-size: 13px;
+}
+
+.device-table th {
+  background: var(--surface-subtle);
+  color: var(--muted);
+  padding: 12px 14px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.device-table td {
+  padding: 13px 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.device-icon,
+.application-icon {
+  background: var(--surface-selected);
+  border-radius: 6px;
+}
+
+.metric-bar {
+  background: var(--border);
+}
+
+.device-modal {
+  background: var(--panel);
+  border-color: var(--border);
+  border-radius: 10px;
+}
+
+.detail-card,
+.service-device-card {
+  background: var(--surface-subtle);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.services-grid {
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  align-items: start;
+  gap: 12px;
+}
+
+.service-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.notification-row {
+  padding: 13px 12px;
+}
+
+.notification-row.unread {
+  background: var(--surface-subtle);
+}
+
+.notification-content p {
+  color: var(--text);
+}
+
+.secondary-button,
+.sound-enable-button {
+  border-radius: 6px;
+  background: var(--surface-selected);
+  border-color: var(--border);
+  color: var(--blue);
+}
+
+.dashboard-footer {
+  color: var(--muted);
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .signature-sidebar {
+    width: 215px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .summary-grid {
+    grid-template-columns:
+      repeat(auto-fit, minmax(145px, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .signature-sidebar,
+  .signature-sidebar.is-collapsed {
+    width: 64px;
+    padding: 16px 8px;
+  }
+
+  .signature-brand {
+    justify-content: center;
+    padding: 0 0 16px;
+  }
+
+  .signature-brand-text,
+  .signature-group-label,
+  .signature-nav-label,
+  .signature-server-label,
+  .signature-collapse {
+    display: none;
+  }
+
+  .signature-sidebar .nav-item {
+    justify-content: center;
+    padding: 11px 8px;
+  }
+
+  .signature-server-info {
+    justify-content: center;
+  }
+
+  .signature-sidebar .notification-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 9px;
+    padding: 2px 4px;
+  }
+
+  .main-content {
+    padding: 12px;
+  }
+
+  .dashboard-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .summary-grid {
+    grid-template-columns:
+      repeat(auto-fit, minmax(125px, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signature-sidebar {
+    transition: none;
+  }
+}
